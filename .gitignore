@@ -1,2 +1,5 @@
 flowmm/
+flowmm_env.yml
 .vscode/
+lemat-genbench/
+artifacts/
