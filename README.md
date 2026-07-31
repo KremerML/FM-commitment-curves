@@ -18,6 +18,22 @@ In a flow-matching de novo crystal generator, using the decoded endpoint predict
 
 A hierarchy built from attributes that are coarsenings or composites of each other is mostly measuring the attribute algebra, not the model. The reason composition and coordination environment matter isn't just coverage — it's that they're the only attributes on genuinely independent axes, so an ordering among them (composition vs symmetry vs coordination) can't be a coarsening tautology or a decode-dependency
 
+## Documentation
+
+- **`METHODS_commitment_curves.md`** — how commitment curves are actually computed,
+  derived from first principles: the endpoint lens `x̂₁(t) = x_t + (1−t)·v_t` and the
+  three conditions that make it valid, the decoder battery, the last-exit definition of
+  τ, the confound corrections (P1-final, validity, base-distribution artifacts), the
+  results as committed, and the gaps versus the plan. **Read this first** — it describes
+  what the notebooks do, whereas the plan below describes what they were meant to do.
+- **`PLAN_commitment_curves.md`** — the operational 0-to-1 plan and the locked research
+  question. Phase 1 is partially implemented; see §9 of the methods doc for the delta.
+- `csp.ipynb` — reconstruction (CSP) trajectories: single-trajectory dissection, then
+  batch commitment analysis over ~500 validation samples.
+- `dng.ipynb` — de novo generation: sanity gate, trajectory recording + lens artifact,
+  composition lens, cross-axis commitment curves.
+- `eda.ipynb` — superseded exploratory notebook, kept for history.
+
 ## Benchmarking on LeMat-GenBench
 
 `lemat_genbench.ipynb` benchmarks the FlowMM DNG checkpoint on

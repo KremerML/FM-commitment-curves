@@ -2,4 +2,5 @@ flowmm/
 flowmm_env.yml
 .vscode/
 lemat-genbench/
+crystalite/
 artifacts/
