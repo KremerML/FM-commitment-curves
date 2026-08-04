@@ -20,6 +20,14 @@ A hierarchy built from attributes that are coarsenings or composites of each oth
 
 ## Documentation
 
+- **`commitment_curves_explained.ipynb`** — an educational notebook that derives the
+  method from first principles on a 2-D toy flow with a closed-form marginal velocity
+  field, so every step is drawn and numerically verified: why a deterministic ODE forces
+  "readability" rather than "decision", why the `(1−t)` readout is the posterior mean and
+  not a heuristic, why commitment is a curvature phenomenon, which attribute orderings are
+  tautologies and which are findings, and why last-exit beats first-arrival. The final
+  section runs the same two functions on `artifacts/dng_traj_recording.pt` and reproduces
+  the §8 numbers below. **Start here if you are new to the method.**
 - **`METHODS_commitment_curves.md`** — how commitment curves are actually computed,
   derived from first principles: the endpoint lens `x̂₁(t) = x_t + (1−t)·v_t` and the
   three conditions that make it valid, the decoder battery, the last-exit definition of
